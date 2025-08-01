@@ -1,0 +1,393 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+  font-family: "CookieRun-Regular";
+}
+@font-face {
+  font-family: "CookieRun-Regular";
+  src: url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/CookieRun-Regular.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "GongGothicMedium";
+  src: url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff")
+    format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+.container {
+  height: 330vh;
+  overflow: hidden;
+}
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  background-color: #fff;
+  z-index: 100;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  /* gap: 100px; */
+  background-color: #fff;
+}
+header ul li {
+  display: flex;
+  align-items: center;
+  cursor: default;
+  height: 100%;
+  padding: 0 50px;
+  transition: 0s;
+}
+.main_text {
+  cursor: default;
+
+  width: 100%;
+  height: 100vh;
+  font-family: "GongGothicMedium";
+  font-size: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 0;
+}
+.con2 {
+  height: 200vh;
+  margin-top: 150px;
+  opacity: 0;
+}
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+.Introduce_myself {
+  display: flex;
+  gap: 90px;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background-color: #ccc;
+}
+.Introduce_myself .img-con {
+  border: 5px solid black;
+  border-radius: 20px;
+  width: 400px;
+  height: 500px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+.profile-img {
+  height: 100%;
+}
+
+.me {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.me > h1 {
+  font-size: 50px;
+}
+.me > h3 {
+  font-size: 20px;
+}
+.education {
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  gap: 10px;
+  margin: 30px 0;
+}
+h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.moment {
+  display: inline-block;
+  width: 120px;
+  margin-right: 10px;
+}
+.content-awards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.icon-con {
+  display: flex;
+  gap: 10px;
+}
+.icon > svg {
+  width: 100px;
+  height: 100px;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.content:nth-child(3) {
+  background-color: #ccc;
+}
+.gongback {
+  height: 10vh;
+}
+.github {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.gotoGithub {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  gap: 5px;
+  background-color: #fff;
+  padding: 10px 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  margin-top: 40px;
+}
+.gotoGithub:hover {
+  background-color: #000;
+  color: #fff;
+}
+.gotoGithub:hover > svg > g > g {
+  fill: #fff;
+}
+
+.project {
+  width: 20vw;
+  height: 20vh;
+  border: 1px solid #000;
+}
+
+.content-awards {
+  font-family: "Pretendard", sans-serif;
+
+  text-align: center;
+}
+
+.content-awards > h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.awards {
+  min-width: 800px;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 900px;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.award-card {
+  background: #fff;
+  border-radius: 16px;
+  font-size: 25px;
+  padding: 20px;
+  width: 20vw;
+  min-width: 390px;
+  height: 15vh;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  border-left: 5px solid #ccc;
+  transition: transform 0.2s ease;
+}
+
+.award-card:hover {
+  transform: scale(1.02);
+}
+
+.date {
+  font-size: 20px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.desc {
+  font-weight: bold;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+/* 색상 지정 */
+.blue {
+  border-left-color: #3b82f6;
+}
+.green {
+  border-left-color: #22c55e;
+}
+.orange {
+  border-left-color: #f59e0b;
+}
+.red {
+  border-left-color: #ef4444;
+}
+
+.content-project {
+  display: flex;
+  flex-direction: column;
+  font-family: "Pretendard", sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 40px 20px;
+  gap: 20px;
+  height: 120vh;
+  text-align: center;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  text-align: left;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 16px;
+  width: 300px;
+}
+
+.project-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.project-desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.tags {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 12px;
+}
+.link {
+  color: #007bff;
+}
+
+.project-links a {
+  text-decoration: none;
+  color: #007bff;
+  font-size: 14px;
+}
+
+.project-links a:hover {
+  text-decoration: underline;
+}
+
+.logo-img {
+  width: 100%;
+  height: 160px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+.logo-img1 {
+  background-image: url(./img/logoBlack.png);
+}
+.logo-img2 {
+  background-image: url(./img/LF_logo.png);
+}
+.logo-img3 {
+  background-image: url(./img/CLEANTECH.png);
+}
+.logo-img4 {
+  background-image: url(./img/todolist.png);
+}
+.logo-img5 {
+  background-color: #000;
+  background-image: url(./img/gaonLogo.png);
+}
+
+/* js */
+
+.main_text {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.5s ease;
+}
+.main_text.hidden {
+  opacity: 0;
+  transform: translateY(-50vh);
+}
+
+.con2 {
+  opacity: 0;
+  transform: translateY(50vh);
+  transition: all 0.5s ease;
+}
+.con2.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+header {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+header.visible {
+  opacity: 1;
+}
